@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f5ef">
+<meta name="description" content="A gentle, daily Spanish reading journal of short excerpts from Cien años de soledad, for a beginner.">
+<title>Un día en Macondo · Daily Spanish reading</title>
+<link rel="stylesheet" href="style.css">
+<script src="lessons.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a href="#today" class="brand" aria-label="Un día en Macondo, today">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <div><div class="brand-name">Un día en Macondo<span>.</span></div><div class="brand-subtitle">A daily Spanish reading journal</div></div>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#today" data-tab="today" aria-current="page">Today</a>
+      <a href="#log" data-tab="log">Reading log</a>
+      <a href="#words" data-tab="words">Wordbook <span id="word-count" class="nav-count" hidden></span></a>
+    </nav>
+  </div>
+</header>
+<main class="shell" id="main">
+  <div class="topline">
+    <div>
+      <div class="eyebrow" id="date"></div>
+      <h1 id="page-title">Today's reading</h1>
+    </div>
+    <div class="level"><span class="level-dot"></span> Beginner <span class="level-divider"></span> Duolingo 10</div>
+  </div>
+  <div id="layout" class="layout">
+    <section id="content" aria-label="Daily Spanish reading"></section>
+    <aside id="sidebar" aria-label="Reading progress"></aside>
+  </div>
+  <footer>Based on <i>Cien años de soledad</i> by Gabriel García Márquez <span class="foot-dot">·</span> Made for a little learning every day.</footer>
+</main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
